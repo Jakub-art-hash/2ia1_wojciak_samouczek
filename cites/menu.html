@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona główna</title>
+    <link rel="stylesheet" href="../style/reset.css">
+    <link rel="stylesheet" href="../style/style.css">
+    <style>
+        aside{
+            text-align: left;
+        }
+        aside p{
+            margin-bottom:15px;
+            font-size: 20px;
+        }
+        #poziome li{
+            display: inline-block;
+            border: 2px solid black;
+            width:50px;
+            text-align: center;
+        }
+        #poziome{
+            margin-bottom:15px;
+        }
+        #pionowe{
+            margin-bottom:15px;
+        }
+        #pionowe li{
+            display: block;
+            border: 2px solid black;
+            width:50px;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+        #rozwijalne li {
+            display:inline;
+        }
+        
+        #rozwijalne a{
+            display: inline-block;
+            border-bottom: none;
+            width:100px;
+            padding:10px;
+            margin-right: 5px;
+            text-align: center;
+            margin-bottom:0px;
+        }
+        #rozwijalne ul{
+            margin:0;
+            padding:0;
+            list-style-type: none;
+            position: relative;
+        }
+        #rozwijalne ul ul{
+            position:absolute;
+            top:100%;
+            display: none;
+        }
+        #rozwijalne ul ul a{
+            display: block;
+            border-top: none;
+        }
+        #rozwijalne ul li:hover > ul {
+            display: block;
+        }
+        .drugi{
+            left:120px;
+        }
+        .trzeci{
+            left:240px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Samouczek HTML5 i CSS3</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><p>HTML</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/uklad_strony.html">Układ strony</a></li>
+                    <li><a href="../cites/znaczniki.html">Znaczniki</a></li>
+                    <li><a href="../cites/tabele.html">Tabele</a></li>
+                    <li><a href="../cites/listy.html">Listy</a></li>
+                </ul>
+                <li><p>CSS</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie_css.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/wlasciwosci.html">właściwości</a></li>
+                    <li><a href="../cites/rodzaje_selektorow.html">rodzaje selektorów</a></li>
+                    <li><a href="../cites/jednostki.html">jednostki w css</a></li>
+                    <li><a href="../cites/model_pudelkowy.html">model pudełkowy</a></li>
+                    <li><a href="../cites/menu.html">menu</a></li>
+                    <li><a href="../cites/mapa_odsylaczy.html">mapa odsyłaczy</a></li>
+                    <li><a href="../cites/pozycjowanie_elementow_na_stronie.html">pozycjonowanie elementów na stronie</a></li>
+                    <li><a href="../cites/formularze.html">formularze</a></li>
+                    <li><a href="../cites/strony_responsywne.html">strony responsywne</a></li>
+                    <li><a href="../cites/animacje.html">animacje</a></li>
+                    <li><a href="../cites/obrazy_SVG.html">obrazy SVG</a></li>
+                    <li><a href="../cites/multimedia_na_stronie_internetowej.html">multimedia na stronie internetowej</a></li>
+                </ul>
+                <li><a href="../index.html">Strona główna</a></li>
+            </ul>
+        </nav>
+        <aside>
+            <h2>Co to jest menu?</h2>
+            <hr>
+            <p>Menu - część strony, która służy do nawigacji, czyli przechodzenia do różnych podstron lub sekcji.</p>
+            <br>
+            <h2>Rodzaje menu</h2>
+            <hr>
+            <p>Menu poziome - elementy ułożone są w poziomie</p>
+            <div id="poziome">
+            <ul>
+                <li><a href="#">1</a></li>
+                <li><a href="#">2</a></li>
+                <li><a href="#">3</a></li>
+            </ul>
+            </div>
+            <p>Menu pionowe</p>
+            <div id="pionowe">
+            <ul>
+                <li><a href="#">1</a></li>
+                <li><a href="#">2</a></li>
+                <li><a href="#">3</a></li>
+            </ul>
+            </div>
+            <P>Menu rozwijane</P>
+            <div id="rozwijalne">
+            <ul>
+                <li><a href="#">1</a>
+                <ul>
+                        <li><a href="#">Opcja 1</a></li>
+                        <li><a href="#">Opcja 2</a></li>
+                </ul>
+                </li>
+                <li><a href="#">2</a>
+                <ul class="drugi">
+                        <li><a href="#">Opcja 3</a></li>
+                        <li><a href="#">Opcja 4</a></li>
+                </ul>
+                </li>
+                <li><a href="#">3</a>
+                <ul class="trzeci">
+                        <li><a href="#">Opcja 5</a></li>
+                        <li><a href="#">Opcja 6</a></li>
+                </ul>
+                </li>
+            </ul>
+            </div>
+        </aside>
+    </main>
+</body>
+</html>

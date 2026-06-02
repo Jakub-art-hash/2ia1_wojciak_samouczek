@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona główna</title>
+    <link rel="stylesheet" href="../style/reset.css">
+    <link rel="stylesheet" href="../style/style.css">
+    <style>
+        .box-model-wrap {
+            justify-content: center;
+            margin-top: 2rem;
+            width:500px;
+            color:black;
+        }
+
+        .bm {
+            font-family: monospace;
+            font-size: 0.75rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .bm-margin   { 
+            background: #b68a56;
+            border: 2px dashed #ea580c;
+            padding: 2rem; 
+            border-radius: 2px; 
+        }
+        .bm-border   { 
+            background: #d9b14c; 
+            border: 3px solid #92400e; 
+            padding: 1.5rem; 
+            margin-top: 0.5rem; 
+        }
+        .bm-padding  { 
+            background: #73dc81; 
+            border: 2px dashed #16a34a; 
+            padding: 1.5rem; 
+        }
+        .bm-content  { 
+            background: #487ab8; 
+            border: 2px solid #1d4ed8; 
+            padding: 1rem 2rem; 
+            font-weight: 500; 
+        }
+
+        .bm-label {
+            display: block;
+            font-size: 0.65rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            margin-bottom: 0.25rem;
+        }
+        aside{
+            text-align: left;
+        }
+        aside p{
+            margin-bottom:15px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Samouczek HTML5 i CSS3</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><p>HTML</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/uklad_strony.html">Układ strony</a></li>
+                    <li><a href="../cites/znaczniki.html">Znaczniki</a></li>
+                    <li><a href="../cites/tabele.html">Tabele</a></li>
+                    <li><a href="../cites/listy.html">Listy</a></li>
+                </ul>
+                <li><p>CSS</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie_css.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/wlasciwosci.html">właściwości</a></li>
+                    <li><a href="../cites/rodzaje_selektorow.html">rodzaje selektorów</a></li>
+                    <li><a href="../cites/jednostki.html">jednostki w css</a></li>
+                    <li><a href="../cites/model_pudelkowy.html">model pudełkowy</a></li>
+                    <li><a href="../cites/menu.html">menu</a></li>
+                    <li><a href="../cites/mapa_odsylaczy.html">mapa odsyłaczy</a></li>
+                    <li><a href="../cites/pozycjowanie_elementow_na_stronie.html">pozycjonowanie elementów na stronie</a></li>
+                    <li><a href="../cites/formularze.html">formularze</a></li>
+                    <li><a href="../cites/strony_responsywne.html">strony responsywne</a></li>
+                    <li><a href="../cites/animacje.html">animacje</a></li>
+                    <li><a href="../cites/obrazy_SVG.html">obrazy SVG</a></li>
+                    <li><a href="../cites/multimedia_na_stronie_internetowej.html">multimedia na stronie internetowej</a></li>
+                </ul>
+                <li><a href="../index.html">Strona główna</a></li>
+            </ul>
+        </nav>
+        <aside>
+            <h2>Czym jest model pudełkowy?</h2>
+            <hr>
+            <p>Model pudełkowy opisuje sposób, w jaki przeglądarka oblicza rozmiar i rozmieszczenie elementów na stronie. Każdy element HTML jest traktowany jak prostokątne pudełko.</p>
+            <br>
+            <h2>Jak wygląda?</h2> 
+            <hr>
+            <div class="box-model-wrap">
+                <div class="bm">
+                    <div class="bm-margin">
+                    <span class="bm-label">margin</span>
+                        <div class="bm-border">
+                            <span class="bm-label">border</span>
+                            <div class="bm-padding">
+                            <span class="bm-label">padding</span>
+                                <div class="bm-content">
+                                    <span class="bm-label">content</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </aside>
+    </main>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona główna</title>
+    <link rel="stylesheet" href="../style/reset.css">
+    <link rel="stylesheet" href="../style/style.css">
+    <style>
+        aside{
+            text-align: left;
+        }
+        aside p{
+            margin-bottom:15px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Samouczek HTML5 i CSS3</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><p>HTML</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/uklad_strony.html">Układ strony</a></li>
+                    <li><a href="../cites/znaczniki.html">Znaczniki</a></li>
+                    <li><a href="../cites/tabele.html">Tabele</a></li>
+                    <li><a href="../cites/listy.html">Listy</a></li>
+                </ul>
+                <li><p>CSS</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie_css.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/wlasciwosci.html">właściwości</a></li>
+                    <li><a href="../cites/rodzaje_selektorow.html">rodzaje selektorów</a></li>
+                    <li><a href="../cites/jednostki.html">jednostki w css</a></li>
+                    <li><a href="../cites/model_pudelkowy.html">model pudełkowy</a></li>
+                    <li><a href="../cites/menu.html">menu</a></li>
+                    <li><a href="../cites/mapa_odsylaczy.html">mapa odsyłaczy</a></li>
+                    <li><a href="../cites/pozycjowanie_elementow_na_stronie.html">pozycjonowanie elementów na stronie</a></li>
+                    <li><a href="../cites/formularze.html">formularze</a></li>
+                    <li><a href="../cites/strony_responsywne.html">strony responsywne</a></li>
+                    <li><a href="../cites/animacje.html">animacje</a></li>
+                    <li><a href="../cites/obrazy_SVG.html">obrazy SVG</a></li>
+                    <li><a href="../cites/multimedia_na_stronie_internetowej.html">multimedia na stronie internetowej</a></li>
+                </ul>
+                <li><a href="../index.html">Strona główna</a></li>
+            </ul>
+        </nav>
+        <aside>
+            <h2>Czym są formularze?</h2>
+            <hr>
+            <p>Formularz - element strony, który pozwala użytkownikowi wprowadzać dane i je wysyłać</p>
+            <h2>Podstawowa struktura formularzy</h2>
+            <hr>
+            <p>&lt;form action="#" method="post"&gt;</p>
+            <p class="przesuniecie1">&lt;label for="imie"&gt;Imię:&lt;/label&gt;</p>
+            <p class="przesuniecie1">&lt;input type="text" id="imie" name="imie"&gt;</p>
+            <p class="przesuniecie1">&lt;label for="email"&gt;Email:&lt;/label&gt;</p>
+            <p class="przesuniecie1">&lt;input type="email" id="email" name="email"&gt;</p>
+            <p class="przesuniecie1">&lt;label for="haslo"&gt;Hasło:&lt;/label&gt;</p>
+            <p class="przesuniecie1">&lt;input type="password" id="haslo" name="haslo"&gt;</p>
+            <p class="przesuniecie1">&lt;button type="submit"&gt;Wyślij&lt;/button&gt;</p>
+            <p >&lt;/form&gt;</p>
+            <br>
+            <form action="#" method="post">
+                <label for="imie">Imię:</label>
+                <input type="text" id="imie" name="imie">
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <br><br>
+                <label for="haslo">Hasło:</label>
+                <input type="password" id="haslo" name="haslo">
+                <br><br>                           
+                <button type="submit">Wyślij</button>
+            </form>
+            <br>
+            <h2>Znaczniki formularzy</h2>
+            <hr>
+            <p>form - cały formularz</p>
+            <p>input - pole do wpisywania danych</p>
+            <p>label - opis pola</p>
+            <p>textarea - duże pole tekstowe</p>
+            <p>button - przycisk</p>
+            <p>select - lista rozwijana</p>
+            <p>option - pojedyncza opcja w select</p>
+            <p>fieldset - grupa pól formularza</p>
+            <p>legend - tytuł grupy pól</p>
+            <p>datalist - lista podpowiedzi</p>
+            <p>output - wynik (np. obliczenia)</p>
+            <h2>Atrybuty formularza</h2>
+            <hr>    
+            <p>action - gdzie wysłać dane</p>
+            <p>method - sposób wysyłania (GET / POST)</p>
+            <p>autocomplete - włączanie podpowiedzi</p>
+            <h2>Atrybuty input</h2>
+            <hr>
+            <p>type - typ pola</p>
+            <p>name - nazwa danych wysyłanych na serwer</p>
+            <p>value - wartość pola</p>
+            <p>placeholder - podpowiedź w polu</p>
+            <p>required - pole obowiązkowe</p>
+            <p>disabled - zablokowane pole</p>
+            <p>readonly - tylko do odczytu</p>
+            <p>checked - zaznaczone (checkbox / radio)</p>
+            <p>min - minimalna wartość</p>
+            <p>max - maksymalna wartość</p>
+            <p>maxlength - maksymalna liczba znaków</p>
+            <h2>Atrybuty select/option</h2>
+            <hr>
+            <p>multiple - pozwala wybrać wiele opcji</p>
+            <p>selected - domyślnie zaznaczona opcja</p>
+            <h2>Atrybuty button</h2>
+            <hr>
+            <p>submit - wysyłanie formularza</p>
+            <p>reset - reset formularza</p>
+            <p>button - zwykły przycisk</p>
+            <h2>Typy input</h2>
+            <hr>
+            <p>text - tekst</p>
+            <p>password - hasło (ukryte znaki)</p>
+            <p>email - adres email</p>
+            <p>number - liczby</p>
+            <p>checkbox - zaznaczanie wielu opcji</p>
+            <p>radio - wybór jednej opcji</p>
+            <p>file - plik</p>
+            <p>date - data</p>
+            <p>time - godzina</p>
+            <p>range - suwak</p>
+        </aside>
+    </main>
+</body>
+</html>

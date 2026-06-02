@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona główna</title>
+    <link rel="stylesheet" href="../style/reset.css">
+    <link rel="stylesheet" href="../style/style.css">
+    <style>
+        aside{
+            text-align: left;
+        }
+        aside p{
+            font-size:25px;
+            margin-bottom: 15px;
+        }
+        .pudelko{
+            position:relative;
+            animation-name: przesun;
+            animation-duration:3s;
+            width:100px;
+            background-color: white;
+            border:2px solid black;
+            text-align: center;
+        }
+        @keyframes przesun{
+            from{
+                left:0px;
+            }
+            to{
+                left:100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Samouczek HTML5 i CSS3</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><p>HTML</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/uklad_strony.html">Układ strony</a></li>
+                    <li><a href="../cites/znaczniki.html">Znaczniki</a></li>
+                    <li><a href="../cites/tabele.html">Tabele</a></li>
+                    <li><a href="../cites/listy.html">Listy</a></li>
+                </ul>
+                <li><p>CSS</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie_css.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/wlasciwosci.html">właściwości</a></li>
+                    <li><a href="../cites/rodzaje_selektorow.html">rodzaje selektorów</a></li>
+                    <li><a href="../cites/jednostki.html">jednostki w css</a></li>
+                    <li><a href="../cites/model_pudelkowy.html">model pudełkowy</a></li>
+                    <li><a href="../cites/menu.html">menu</a></li>
+                    <li><a href="../cites/mapa_odsylaczy.html">mapa odsyłaczy</a></li>
+                    <li><a href="../cites/pozycjowanie_elementow_na_stronie.html">pozycjonowanie elementów na stronie</a></li>
+                    <li><a href="../cites/formularze.html">formularze</a></li>
+                    <li><a href="../cites/strony_responsywne.html">strony responsywne</a></li>
+                    <li><a href="../cites/animacje.html">animacje</a></li>
+                    <li><a href="../cites/obrazy_SVG.html">obrazy SVG</a></li>
+                    <li><a href="../cites/multimedia_na_stronie_internetowej.html">multimedia na stronie internetowej</a></li>
+                </ul>
+                <li><a href="../index.html">Strona główna</a></li>
+            </ul>
+        </nav>
+        <aside>
+            <h2>Czym są animacje CSS?</h2>
+            <hr>
+            <p>Animacje CSS pozwalają zmieniać wygląd elementów bez używania JavaScript. Można animować m.in. położenie, rozmiar, kolor, obrót czy przezroczystość.</p>
+            <br>
+            <h2>Struktura przykładowej animacji</h2>
+            <hr>
+            <p>@keyframes przesun {</p>
+            <p>from {</p>
+            <p>left:0px</p>
+            <p>}</p>
+            <p>to {</p>
+            <p>left:100px;</p>
+            <p>}</p>
+            <p>}</p>
+            <br>
+            <p>.pudelko {</p>
+            <p>animation-name: przesun;</p>
+            <p>animation-duration: 2s;</p>
+            <p>position:relative;</p>
+            <p>}</p>
+            <br>
+            <div class="pudelko">
+            <p>Witam</p>
+            </div>
+            <br>
+            <h2>Wartości animation</h2>
+            <hr>
+            <p>animation-name – określa nazwę animacji zdefiniowanej w @keyframes</p>
+            <p>animation-duration – określa czas trwania animacji</p>
+            <p>animation-delay – określa opóźnienie rozpoczęcia animacji</p>
+            <p>animation-iteration-count – określa liczbę powtórzeń animacji</p>
+            <p>animation-direction – określa kierunek odtwarzania animacji</p>
+            <p>animation-timing-function – określa tempo animacji</p>
+            <p>animation-fill-mode – określa stan elementu przed rozpoczęciem i po zakończeniu animacji</p>
+            <p>animation-play-state – określa czy animacja jest odtwarzana czy zatrzymana</p>
+            <p>animation – właściwość skrócona pozwalająca ustawić kilka parametrów animacji jednocześnie</p>
+        </aside>
+    </main>
+</body>
+</html>

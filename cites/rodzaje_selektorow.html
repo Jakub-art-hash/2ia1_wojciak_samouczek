@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona główna</title>
+    <link rel="stylesheet" href="../style/reset.css">
+    <link rel="stylesheet" href="../style/style.css">
+    <style>
+        aside{
+            text-align: left;
+        }
+        aside p{
+            margin-bottom:15px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Samouczek HTML5 i CSS3</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><p>HTML</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/uklad_strony.html">Układ strony</a></li>
+                    <li><a href="../cites/znaczniki.html">Znaczniki</a></li>
+                    <li><a href="../cites/tabele.html">Tabele</a></li>
+                    <li><a href="../cites/listy.html">Listy</a></li>
+                </ul>
+                <li><p>CSS</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie_css.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/wlasciwosci.html">właściwości</a></li>
+                    <li><a href="../cites/rodzaje_selektorow.html">rodzaje selektorów</a></li>
+                    <li><a href="../cites/jednostki.html">jednostki w css</a></li>
+                    <li><a href="../cites/model_pudelkowy.html">model pudełkowy</a></li>
+                    <li><a href="../cites/menu.html">menu</a></li>
+                    <li><a href="../cites/mapa_odsylaczy.html">mapa odsyłaczy</a></li>
+                    <li><a href="../cites/pozycjowanie_elementow_na_stronie.html">pozycjonowanie elementów na stronie</a></li>
+                    <li><a href="../cites/formularze.html">formularze</a></li>
+                    <li><a href="../cites/strony_responsywne.html">strony responsywne</a></li>
+                    <li><a href="../cites/animacje.html">animacje</a></li>
+                    <li><a href="../cites/obrazy_SVG.html">obrazy SVG</a></li>
+                    <li><a href="../cites/multimedia_na_stronie_internetowej.html">multimedia na stronie internetowej</a></li>
+                </ul>
+                <li><a href="../index.html">Strona główna</a></li>
+            </ul>
+        </nav>
+        <aside>
+            <h2>W css wyróżnia się wiele typów selektorów. Oto parę z nich</h2>
+            <hr>
+            <p>Selektor elementu (tagu) - wybiera wszystkie elementy danego typu. Przykład: p { }</p>
+            <p>Selektor klasy - wybiera elementy z określoną klasą. Przykład: .menu { }</p>
+            <p>Selektor ID - wybiera element o konkretnym identyfikatorze. Przykład: #pierwszy { }</p>
+            <p>Selektor uniwersalny - wybiera wszystkie elementy. Przykład: * { }</p>
+            <p>Selektor grupujący - styluje kilka selektorów jednocześnie. Przykład: h1, h2, p { }</p>
+            <p>Selektor potomka - wybiera elementy znajdujące się wewnątrz innego elementu. Przykład: div p { }</p>
+            <p>Selektor dziecka - wybiera tylko bezpośrednie dzieci elementu. Przykład: div > p { }</p>
+            <p>Selektor atrybutu - wybiera elementy posiadające określony atrybut. Przykład: [title] { }</p>
+            <p>Selektor atrybutu z wartością - wybiera elementy z konkretną wartością atrybutu. Przykład: [type="text"] { }</p>
+            <p>Selektor :hover - styl po najechaniu kursorem. Przykład: a:hover { }</p>
+            <p>Selektor :active - styl podczas kliknięcia elementu. Przykład: button:active { }</p>
+            <p>Selektor :focus - styl aktywnego pola formularza. Przykład: input:focus { }</p>
+            <p>Selektor :visited - styl odwiedzonego linku. Przykład: a:visited { }</p>
+            <p>Selektor :link - styl nieodwiedzonego linku. Przykład: a:link { }</p>
+            <p>Selektor ::before - dodaje zawartość przed elementem. Przykład: p::before { }</p>
+            <p>Selektor ::after - dodaje zawartość po elemencie. Przykład: p::after { }</p>
+            <p>Selektor ::first-letter - stylizuje pierwszą literę. Przykład: p::first-letter { }</p>
+            <p>Selektor ::first-line - stylizuje pierwszą linię tekstu. Przykład: p::first-line { }</p>
+            <p>Selektor ::selection - stylizuje zaznaczony tekst. Przykład: ::selection { }</p>
+        </aside>
+    </main>
+</body>
+</html>

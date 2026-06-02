@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona główna</title>
+    <link rel="stylesheet" href="../style/reset.css">
+    <link rel="stylesheet" href="../style/style.css">
+    <style>
+        aside{
+            text-align: left;
+        }
+        aside p{
+            font-size:25px;
+            margin-bottom: 15px;
+        }
+        aside ul{
+            margin-left:50px;
+            list-style-type: square;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Samouczek HTML5 i CSS3</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><p>HTML</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/uklad_strony.html">Układ strony</a></li>
+                    <li><a href="../cites/znaczniki.html">Znaczniki</a></li>
+                    <li><a href="../cites/tabele.html">Tabele</a></li>
+                    <li><a href="../cites/listy.html">Listy</a></li>
+                </ul>
+                <li><p>CSS</p></li>
+                <ul class="listwa">
+                    <li><a href="../cites/wprowadzenie_css.html">Wprowadzenie</a></li>
+                    <li><a href="../cites/wlasciwosci.html">właściwości</a></li>
+                    <li><a href="../cites/rodzaje_selektorow.html">rodzaje selektorów</a></li>
+                    <li><a href="../cites/jednostki.html">jednostki w css</a></li>
+                    <li><a href="../cites/model_pudelkowy.html">model pudełkowy</a></li>
+                    <li><a href="../cites/menu.html">menu</a></li>
+                    <li><a href="../cites/mapa_odsylaczy.html">mapa odsyłaczy</a></li>
+                    <li><a href="../cites/pozycjowanie_elementow_na_stronie.html">pozycjonowanie elementów na stronie</a></li>
+                    <li><a href="../cites/formularze.html">formularze</a></li>
+                    <li><a href="../cites/strony_responsywne.html">strony responsywne</a></li>
+                    <li><a href="../cites/animacje.html">animacje</a></li>
+                    <li><a href="../cites/obrazy_SVG.html">obrazy SVG</a></li>
+                    <li><a href="../cites/multimedia_na_stronie_internetowej.html">multimedia na stronie internetowej</a></li>
+                </ul>
+                <li><a href="../index.html">Strona główna</a></li>
+            </ul>
+        </nav>
+        <aside>
+            <h2>Rodzaje znaczników w HTML'u</h2>
+            <hr>
+            <p>Znaczniki strukturalne - są to znaczniki tworzące ogólny szkielet dokumentu </p>
+            <ul>
+                <li><p>html - główny znacznik dokumentu HTML. Wszystkie pozostałe elementy strony znajdują się wewnątrz niego</P></li>
+                <li><p>head - zawiera informacje o stronie niewidoczne dla użytkownika, np. tytuł, metadane, style CSS czy skrypty</p></li>
+                <li><p>title - określa tytuł strony widoczny na karcie przeglądarki</p></li>
+                <li><p>body - zawiera całą widoczną zawartość strony</p></li>
+                <li><p>meta - przechowuje dodatkowe informacje o stronie, np. kodowanie znaków</p></li>
+            </ul>
+            <br>
+            <p>Znaczniki semantyczne - opisują znaczenie zawartości</p>
+            <ul>
+                <li><p>header - nagłówek strony lub sekcji</p></li>
+                <li><p>nav - obszar przeznaczony na menu nawigacyjne</p></li>
+                <li><p>main - główna treść strony</p></li>
+                <li><p>section - sekacja tematyczna zawierająca powiązane treści</p></li>
+                <li><p>article - samodzielna treść</p></li>
+                <li><p>aside - treść poboczna np. reklamy lub dodatkowe informacje</p></li>
+                <li><p>footer - stopka strony lub sekcji</P></li>
+                <li><p>address - dane kontaktowe autora lub właściciela strony</p></li>
+                <li><p>figure - samodzielny element lub wykres</p></li>
+                <li><p>figcaption - samodzielny element np. ilustracja lub wykres</p></li>
+            </ul>
+            <br>
+            <P>Znaczniki tekstowe - służą do formatowania i organizacji tekstu</P>
+            <ul>
+                <li><p>&lt;h1&gt; - &lt;h6&gt; - nagłówki od najważniejszego &lt;h1&gt; do najmiej ważnego &lt;h6&gt;</p></li>
+                <li><p>p - akapit tekstu</p></li>
+                <li><p>strong - bardzo ważny tekst (zwykle pogrubiony)</p></li>
+                <li><p>em - tekst wymagający zaakcentowania (zwykle kursywa)</p></li>
+                <li><p>b - pogrubienie bez dodatkowego znaczenia</p></li>
+                <li><p>i - kursywa bez dodatkowego znaczenia</p></li>
+                <li><p>u - podkreślenie tekstu</p></li>
+                <li><p>small - mniejsza czcionka</p></li>
+                <li><p>sub - indeks dolny</p></li>
+                <li><p>sup - ideks górny</p></li>
+                <li><p>del - przekreślony tekst</p></li>
+                <li><p>ins - podkreślenie</p></li>
+                <li><p>blockquote - długi cytat</p></li>
+                <li><p>q - krótki cytat</p></li>
+                <li><p>cite - źródło cytatu lub nazwa dzieła</p></li>
+                <li><p>code - źródło kodu programu</p></li>
+            </ul>
+            <br>
+            <p>Znaczniki list - służą do tworzenia list</p>
+            <br>
+            <p>Znaczniki linków i multimediów</p>
+            <br>
+            <p>Znaczniki tabel - służą do tworzenia tabel</p>
+            <br>
+            <p>Znaczniki formularzy</p>
+            <br>
+            <P>Znaczniki kontenerowe - mają tag otwierający &lt;&gt; i zamykający &lt;/&gt;</P>
+            <br>
+            <p>Znaczniki samodzielne - nie posiadają tagu zamykającego</p>
+        </aside>
+    </main>
+</body>
+</html>
